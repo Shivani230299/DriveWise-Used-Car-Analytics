@@ -39,7 +39,7 @@ BASE_DIR = Path(__file__).resolve().parent
 
 DATA_DIR = BASE_DIR / "Data"
 CLEANED_DIR = DATA_DIR / "Cleaned"
-PROCESSED_DIR = DATA_DIR / "Processed"
+PROCESSED_DIR = DATA_DIR / "processed"
 MODELS_DIR = BASE_DIR / "Models"
 
 
