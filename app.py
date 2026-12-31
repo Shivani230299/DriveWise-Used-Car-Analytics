@@ -35,7 +35,7 @@ st.write(
 
 # Define project directory paths
 
-BASE_DIR = Path(__file__).resolve().parent.parent
+BASE_DIR = Path(__file__).resolve().parent
 
 DATA_DIR = BASE_DIR / "Data"
 CLEANED_DIR = DATA_DIR / "Cleaned"
